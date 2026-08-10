@@ -12,6 +12,12 @@ so the whole repo runs on the installed SciPy stack.
 
 ---
 
+## 🌐 Live demo
+
+**https://counterfactual-anomaly-detection.vercel.app** — live results dashboard: real metrics from `results/metrics.md` plus charts from `results/figures/` (AI Shield dark theme, no model executed server-side).
+
+Interactive **local** demo (Streamlit): `streamlit run demo/app.py` — see [demo/README.md](demo/README.md).
+
 ## 1. Threat model
 
 **Problem.** Insider threats and compromised accounts are *stealthy*: an

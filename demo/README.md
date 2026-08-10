@@ -1,4 +1,6 @@
-# cfano demo — local Streamlit triage console (AI Shield theme)
+# cfano demo — Streamlit triage console (AI Shield theme)
+
+A **live results dashboard** is deployed at https://counterfactual-anomaly-detection.vercel.app (real metrics + figures, AI Shield theme). This Streamlit app is the full local version.
 
 ## Run
 
@@ -26,4 +28,7 @@ All explanations are computed live on the synthetic dataset (no dice-ml, no
 shap — manual implementations). The console mirrors `results/figures/*.png`
 produced by `scripts/run_pipeline.py`.
 
-The demo is intentionally local-only (streamlit); nothing is deployed.
+
+## 🌐 Live demo
+
+https://counterfactual-anomaly-detection.vercel.app — real metrics + figures dashboard (AI Shield theme).
