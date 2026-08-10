@@ -11,3 +11,4 @@ streamlit>=1.30
 # dice-ml>=0.9      # drop-in for counterfactual generation (manual DiCE-style search used instead)
 # shap>=0.44        # drop-in for SHAP values (permutation-importance explanation used instead)
 # alibi>=0.9.3      # alternative counterfactual/explanation library
+flask>=3.0
