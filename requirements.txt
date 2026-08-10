@@ -1,0 +1,13 @@
+# Core (installed & used by the pipeline — the repo runs with ONLY these)
+numpy>=1.26
+scikit-learn>=1.4
+pandas>=2.0
+matplotlib>=3.7
+streamlit>=1.30
+
+# Optional drop-in heavy libs — NOT required, the repo falls back to
+# manual implementations automatically. Install if you want the "real"
+# libraries; everything still works without them.
+# dice-ml>=0.9      # drop-in for counterfactual generation (manual DiCE-style search used instead)
+# shap>=0.44        # drop-in for SHAP values (permutation-importance explanation used instead)
+# alibi>=0.9.3      # alternative counterfactual/explanation library

@@ -1,0 +1,35 @@
+{
+  "model": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "anomaly_rate": 0.13043478260869565,
+    "predicted_anomaly_rate": 0.13043478260869565,
+    "classification_report": "              precision    recall  f1-score   support\n\n           0      1.000     1.000     1.000      1600\n           1      1.000     1.000     1.000       240\n\n    accuracy                          1.000      1840\n   macro avg      1.000     1.000     1.000      1840\nweighted avg      1.000     1.000     1.000      1840\n"
+  },
+  "validity": {
+    "n_flagged_evaluated": 60,
+    "validity_rate": 1.0,
+    "failure_rate": 0.0,
+    "mean_n_features_changed": 1.8,
+    "mean_l1_distance": 4.169559055575927,
+    "cf_generated": 140
+  },
+  "usability": {
+    "n_analyzed": 60,
+    "shap_only_explanation_accuracy": 0.95,
+    "shap_plus_cf_explanation_accuracy": 1.0,
+    "accuracy_gain": 0.05,
+    "causal_insight_added_pct": 0.5666666666666667,
+    "shap_only_actionable_pct": 0.4166666666666667,
+    "cf_actionable_pct": 1.0
+  },
+  "extra": {
+    "n_samples": 1840,
+    "n_anomalous": 240,
+    "anomaly_rate": 0.13043478260869565,
+    "threshold": 0.5,
+    "n_flagged": 240
+  }
+}

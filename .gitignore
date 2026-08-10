@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.log
+# models and caches
+models/
+*.sqlite
+# keep figures + metrics in git so the results are reproducible/visible
+# (uncomment to ignore generated outputs)
+# results/figures/*.png
